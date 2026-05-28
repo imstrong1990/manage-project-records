@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Record Assistant"
+  short_description: "Create durable project records, archives, todo lists, and weekly summaries."
+  default_prompt: "Use $manage-project-records to create or update a durable project record from my daily notes, file activity, and weekly progress."
